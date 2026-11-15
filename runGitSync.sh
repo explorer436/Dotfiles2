@@ -81,7 +81,7 @@ for repo in "${REPOS[@]}"; do
 done
 
 # Build all the static sites
-bash ./buildHugoSites.sh
+# bash ./buildHugoSites.sh
 
 # Post-build check for uncommitted changes
 echo "Checking repositories for uncommitted changes post-build..."
@@ -91,7 +91,8 @@ for repo in "${REPOS[@]}"; do
     # Check main repository
     if cd "$REPO_DIR" 2>/dev/null; then
 	if [ -n "$(git status --porcelain)" ]; then
-	    echo "Uncommitted changes found in $repo after build. Running git-sync..."
+	# echo "Uncommitted changes found in $repo after build. Running git-sync..."
+	echo "Uncommitted changes found in $repo (excluding public). Running git-sync..."
 	    "$GIT_SYNC"
 	fi
 

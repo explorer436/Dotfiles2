@@ -338,29 +338,6 @@
   )
   #+end_src
 
-*** multiple cursors
-
-    Install multiple-cursors and (the dependent package cl-lib) first.
-    If you want to start multiple cursors at a word (or a tag or anything) that exists on multiple lines (the lines do not have to be continuous),
-    mark the word (using Ctrl space) and then do Ctrl Shift . (dot).
-    This will start multiple cursors on the multiple lines.
-    After that, you can do normal operations like delete, insert, cut, copy, etc.
-    There are a lot of features that can be done using this.
-    This needs a lot more research.
-    But this should be a good starting point to insert/delete text on multiple lines based on certain common words in multiple lines.0
-
-    https://github.com/magnars/multiple-cursors.el
-
-    #+begin_src elisp
-      (use-package multiple-cursors
-	:config
-	(global-set-key (kbd "C-S-c C-S-c") 'mc/edit-lines)
-	(global-set-key (kbd "C->") 'mc/mark-next-like-this)
-	(global-set-key (kbd "C-<") 'mc/mark-previous-like-this)
-	(global-set-key (kbd "C-c C-<") 'mc/mark-all-like-this)
-	:ensure t)
-    #+end_src
-
 *** nov mode
 
     #+begin_src elisp
