@@ -17,13 +17,19 @@
 		 :todo "BACKLOG"
 		 :order 9)
 	  (:name "Programming"
-		 :tag ("food" "dinner" "programming")
+		 :tag ("programming")
+	  )
+	  (:name "Health"
+		 :tag ("food" "dinner" "exercise" "health")
 	  )
 	  (:name "Important Money related"
 		 :tag ("finance" "money" "bills")
 	  )
-	  (:name "Money related but not important"
+	  (:name "Balance ledgers for 30 minutes"
 		 :tag ("ledgers")
+	  )
+	  (:name "Notes from Youtube"
+		 :tag ("notesfromyoutube")
 	  )
   )
 ))
