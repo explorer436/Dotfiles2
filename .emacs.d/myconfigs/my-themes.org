@@ -1,7 +1,7 @@
 * How to start emacs without theme?
 
-#+begin_src
-M-x disable-theme
+#+begin_src elisp
+ ;; M-x disable-theme
 #+end_src
 
 * My opinions about themes
@@ -82,26 +82,28 @@ Use the preview feature of consult.
   This brings down a whole bunch of doom themes. Not all of them are great. But they are available for preview.
 
   #+begin_src elisp
-  ;;   (use-package doom-themes
-  ;;   :ensure t
-  ;;   :config
-  ;;   ;; Global settings (defaults)
-  ;;   (setq doom-themes-enable-bold t    ; if nil, bold is universally disabled
-  ;;	      doom-themes-enable-italic t) ; if nil, italics is universally disabled
-  ;;   ;; (load-theme 'doom-gruvbox t)
-  ;;   ;; (load-theme 'doom-dracula t)
-  ;;   (load-theme 'doom-henna t)
-  ;;   ;; (load-theme 'doom-acario-dark t)
-  ;;
-  ;;   ;; Enable flashing mode-line on errors
-  ;;   ;; (doom-themes-visual-bell-config)
-  ;;   ;; Enable custom neotree theme (nerd-icons must be installed!)
-  ;;   ;; (doom-themes-neotree-config)
-  ;;   ;; or for treemacs users
-  ;;   ;; (setq doom-themes-treemacs-theme "doom-atom") ; use "doom-colors" for less minimal icon theme
-  ;;   ;; (doom-themes-treemacs-config)
-  ;;   ;; Corrects (and improves) org-mode's native fontification.
-  ;;   (doom-themes-org-config))
+	     (use-package doom-themes
+	     :ensure t
+	     :config
+    ;;   ;; Global settings (defaults)
+    ;;   (setq doom-themes-enable-bold t    ; if nil, bold is universally disabled
+    ;;	      doom-themes-enable-italic t) ; if nil, italics is universally disabled
+    ;;   ;; (load-theme 'doom-gruvbox t)
+    ;;   ;; (load-theme 'doom-dracula t)
+    ;;   (load-theme 'doom-henna t)
+    ;;   ;; (load-theme 'doom-acario-dark t)
+	     (load-theme 'doom-bluloco-dark t)
+
+    ;;   ;; Enable flashing mode-line on errors
+    ;;   ;; (doom-themes-visual-bell-config)
+    ;;   ;; Enable custom neotree theme (nerd-icons must be installed!)
+    ;;   ;; (doom-themes-neotree-config)
+    ;;   ;; or for treemacs users
+    ;;   ;; (setq doom-themes-treemacs-theme "doom-atom") ; use "doom-colors" for less minimal icon theme
+    ;;   ;; (doom-themes-treemacs-config)
+    ;;   ;; Corrects (and improves) org-mode's native fontification.
+    ;;   (doom-themes-org-config)
+	     )
   #+end_src
 
 * dracula theme
@@ -156,7 +158,7 @@ Use the preview feature of consult.
   This comes with emacs. There is no need to install it.
 
     #+begin_src elisp
-    (load-theme 'leuven-dark t)
+    ;; (load-theme 'leuven-dark t)
     #+end_src
 
 * Customizing leuven-dark

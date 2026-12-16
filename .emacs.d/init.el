@@ -125,5 +125,14 @@
   )
 )
 
+;; Force UTF-8 everywhere
+(set-language-environment "UTF-8")
+(setq default-file-name-coding-system 'utf-8)
+(setq coding-system-for-read 'utf-8)
+(setq coding-system-for-write 'utf-8)
+(set-terminal-coding-system 'utf-8)
+(set-keyboard-coding-system 'utf-8)
+(prefer-coding-system 'utf-8)
+
 (setq custom-file "~/.emacs.d/my-custom-variables-and-faces.el")
 (load custom-file)

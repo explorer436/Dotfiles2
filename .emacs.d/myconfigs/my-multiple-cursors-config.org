@@ -1,0 +1,42 @@
+* multiple cursors
+
+https://github.com/magnars/multiple-cursors.el
+
+Install multiple-cursors and (the dependent package cl-lib) first.
+
+| Command                           | Description                                                                                      |
+|-----------------------------------+--------------------------------------------------------------------------------------------------|
+| mc/mark-next-like-this            | With no region selected, it will just add a cursor on the next line.                             |
+| mc/mark-previous-like-this        |                                                                                                  |
+| mc/mark-next-like-this-word       | With no region selected, it will mark the word or symbol and add a cursor at the next occurrence |
+| mc/mark-previous-like-this-word   |                                                                                                  |
+| mc/mark-next-like-this-symbol     |                                                                                                  |
+| mc/mark-previous-like-this-symbol |                                                                                                  |
+| mc/keyboard-quit                  | Quit out of multiple cursors                                                                     |
+| mc/mark-all-like-this             | Marks all parts of the buffer that matches the current region.                                   |
+| mc/mark-all-dwim                  | Tries to be smart about marking everything you want. Can be pressed multiple times.              |
+
+Operating on regions
+
+| Command                      | Description                                                                 |
+|------------------------------+-----------------------------------------------------------------------------|
+| mc/edit-lines                | Adds one cursor to each line in the current region.                         |
+| mc/edit-beginnings-of-lines  | Adds a cursor at the start of each line in the current region.              |
+| mc/edit-ends-of-lines        | Adds a cursor at the end of each line in the current region.                |
+| mc/mark-all-in-region        | Prompts for a string to match in the region, adding cursors to all of them. |
+| mc/mark-all-in-region-regexp |                                                                             |
+
+If you want to start multiple cursors at a word (or a tag or anything) that exists on multiple lines (the lines do not have to be continuous), mark the word (using Ctrl space) and then call ~M-x mc/mark-all-dwim~. This will start multiple cursors on the multiple lines.
+After that, you can do normal operations like delete, insert, cut, copy, etc.
+
+There are a lot of features that can be done using this. This needs a lot more research. But this should be a good starting point to insert/delete text on multiple lines based on certain common words in multiple lines.
+
+#+begin_src elisp
+  (use-package multiple-cursors
+    :config
+    (global-set-key (kbd "C-S-c C-S-c") 'mc/edit-lines)
+    (global-set-key (kbd "C->") 'mc/mark-next-like-this)
+    (global-set-key (kbd "C-<") 'mc/mark-previous-like-this)
+    (global-set-key (kbd "C-c C-<") 'mc/mark-all-like-this)
+    :ensure t)
+#+end_src
