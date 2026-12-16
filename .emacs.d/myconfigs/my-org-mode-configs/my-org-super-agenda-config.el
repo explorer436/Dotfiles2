@@ -2,6 +2,7 @@
 
 (use-package org-super-agenda
   :ensure t
+  :after org-agenda
   :config
   (org-super-agenda-mode 1)
   (setq org-super-agenda-groups
@@ -34,3 +35,7 @@
   )
 ))
 ;; Hides unscheduled, low-priority noise
+
+;; Verifying It Is Active in -nw
+;; If your agenda looks completely flat (no grouping at all) in emacs -nw, check that org-super-agenda-mode is actually enabled in that session—for instance, if your init.el wraps UI packages inside a (when (display-graphic-p) ...) block, org-super-agenda-mode will be skipped when launching in -nw.
+;; Run M-x describe-variable RET org-super-agenda-mode RET inside emacs -nw to confirm its value is t.
