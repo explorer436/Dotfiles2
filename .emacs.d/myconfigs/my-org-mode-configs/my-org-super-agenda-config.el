@@ -32,6 +32,9 @@
 	  (:name "Notes from Youtube"
 		 :tag ("notesfromyoutube")
 	  )
+	  (:name "Update notes"
+		 :tag ("notes")
+	  )
   )
 ))
 ;; Hides unscheduled, low-priority noise

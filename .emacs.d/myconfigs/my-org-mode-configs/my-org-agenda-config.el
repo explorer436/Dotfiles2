@@ -95,7 +95,7 @@
 	"/home/explorer436//Downloads/GitRepositories/my-personal-things/ThingsToDo/FinanceTasks.org"
 	"/home/explorer436//Downloads/GitRepositories/my-personal-things/ThingsToDo/FixedVolumeTasksToMoveTheNeedleOnLongTermGoals.org"
 	"/home/explorer436//Downloads/GitRepositories/my-personal-things/ThingsToDo/UrgentAndImportant.org"
-	"/home/explorer436//Downloads/GitRepositories/my-personal-things/ThingsToDo/UrgentButNotImportant.org"
+	"/home/explorer436//Downloads/GitRepositories/my-personal-things/ThingsToDo/UpdateLedgers.org"
 	"/home/explorer436//Downloads/GitRepositories/my-personal-things/ThingsToDo/Health.org"
 	"/home/explorer436//Downloads/GitRepositories/my-personal-things/ThingsToDo/Inbox.org"
 	"/home/explorer436//Downloads/GitRepositories/my-personal-things/ThingsToDo/NotesInMindmap.org"
