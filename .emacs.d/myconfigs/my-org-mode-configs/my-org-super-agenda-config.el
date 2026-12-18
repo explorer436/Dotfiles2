@@ -35,6 +35,9 @@
 	  (:name "Update notes"
 		 :tag ("notes")
 	  )
+	  (:name "Birthdays"
+		 :tag ("birthdays")
+	  )
   )
 ))
 ;; Hides unscheduled, low-priority noise
