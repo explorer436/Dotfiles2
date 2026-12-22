@@ -38,6 +38,7 @@ GIT_SYNC="$HOME/Downloads/GitRepositories/git-sync/git-sync"
 
 # The list of repositories
 REPOS=(
+    "ai-and-ml-notes"
     "career-notes"
     "finance-notes"
     "health-notes"
