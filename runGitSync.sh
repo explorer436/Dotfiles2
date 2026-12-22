@@ -23,6 +23,7 @@ echo "Network interface is up."
 # 2. Run these two commands in all of the repositories.
 
 # Or, navigate to the git/config file for that repository and add these two lines at the end: ~/Downloads/GitRepositories/my-personal-things/.git/config
+# NOTE: The name of the branch has to changed to master depending on how it is in github/gitlab. Some hugo themes use "master" instead of "main".
 
 # git config --bool branch.main.sync true
 # git config --bool branch.main.syncNewFiles true
